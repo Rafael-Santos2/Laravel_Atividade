@@ -1,25 +1,30 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Link do bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+  <link rel="stylesheet" href="{{ asset('css/geral.css') }}">
   <title>Editar Usuário</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
 </head>
+
 <body>
   <div class="container mt-5">
-    <h1>Editar Usuário</h1>
+    <h1 class="editar">Editar Usuário</h1>
 
     @if ($errors->any())
-      <div class="alert alert-danger">
-        <ul>
-          @foreach ($errors->all() as $error)
-            <li>{{ $error }}</li>
-          @endforeach
-        </ul>
-      </div>
+    <div class="alert alert-danger">
+      <ul>
+        @foreach ($errors->all() as $error)
+        <li>{{ $error }}</li>
+        @endforeach
+      </ul>
+    </div>
     @endif
 
-    <form action="{{ route('users.update', $user->id) }}" method="POST" class="mt-3">
+    <form action="{{ route('users.update', $user->id) }}" method="POST" class="mt-3 p-4">
       @csrf
       @method('PUT')
 
@@ -39,8 +44,9 @@
       </div>
 
       <button type="submit" class="btn btn-primary">Salvar Alterações</button>
-      <a href="{{ route('users.index') }}" class="btn btn-secondary">Voltar</a>
+      <a href="{{ route('users.index') }}" class="btn btn-secondary mt-3">Voltar</a>
     </form>
   </div>
 </body>
+
 </html>

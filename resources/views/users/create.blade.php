@@ -26,7 +26,7 @@
 
         <div class="botoes d-flex justify-content-between w-100">
             <button type="submit" class="btn btn-primary">Cadastrar</button>
-            <a href="{{ url()->previous()}}" class="btn btn-danger">Voltar</a>
+            <a href="{{ route('welcome') }}" class="btn btn-danger">Voltar</a>
         </div>
     </form>
 </body>

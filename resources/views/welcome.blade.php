@@ -16,7 +16,7 @@
     <div class="principal rounded-5 p-5 d-flex align-items-center justify-content-between">
         <h1>Cadastro Laravel</h1>
         <a href="{{ route('users.create')}}" class="link btn btn-success p-2 mt-2 z-1">Cadastro</a>
-        <a href="{{ route('users.index') }}" class="btn btn-primary">Ver Usuários</a>
+        <a href="{{ route('users.index') }}" class="btn btn-primary mt-3">Ver Usuários</a>
     </div>
 </body>
 

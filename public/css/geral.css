@@ -28,7 +28,7 @@ body::before {
 }
 
 h1 {
-    font-size: 2.5rem;
+    font-size: 2.3rem;
     font-weight: bold;
     background: linear-gradient(90deg, #2c3461, #334da4);
     background-clip: text;
@@ -51,10 +51,11 @@ form {
     height: auto !important;
     backdrop-filter: blur(4px);
     padding: 0px 30px !important;
+    border-radius: 15px;
 }
 
 .form-control {
-    background-color: rgba(255, 255, 255, 0.85);
+    background-color: rgba(189, 209, 255, 0.85);
     border: none;
     padding: 10px 15px;
     border-radius: 8px;
@@ -67,9 +68,26 @@ form {
     box-shadow: 0 0 20px rgba(0, 59, 187, 0.58);
 }
 
+.form-control::placeholder{
+    color: rgba(0, 0, 0, 0.646);
+}
+
 /* Cor do texto dos labels */
 label {
-    color: rgba(214, 219, 248, 0.85);
+    color: rgba(235, 237, 252, 0.85);
     /* Branco suave */
     font-weight: 500;
+}
+
+.btn{
+    width: 150px !important;
+}
+
+h1.editar {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(90deg, #e7ebff, #062488);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
 }

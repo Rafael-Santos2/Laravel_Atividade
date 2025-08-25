@@ -30,7 +30,7 @@ class UserController extends Controller
             'password' => Hash::make($request->password),
         ]);
 
-        return redirect()->route('users.index')->with('success', 'Usuário cadastrado com sucesso!');
+        return redirect()->route('welcome')->with('success', 'Usuário cadastrado com sucesso!');
     }
 
     public function edit($id) {

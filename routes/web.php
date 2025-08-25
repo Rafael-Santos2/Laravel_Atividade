@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
-});
+})->name('welcome');
 
 // CRUD de usuários
 Route::get('/users', [UserController::class, 'index'])->name('users.index');
